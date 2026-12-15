@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171a1b">
+  <meta name="description" content="Un museo interactivo de un día que ya terminó, pero que alguien todavía intenta recordar.">
+  <title>The Night We Met — Museo de un recuerdo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#" aria-label="Volver al inicio" id="brand">ARCHIVO 014 <span>·</span> MUSEO DE UN RECUERDO</a>
+    <div class="top-actions">
+      <span class="chapter-indicator" id="chapterIndicator">ANTES DE ENTRAR</span>
+      <button class="icon-button" id="mapButton" aria-label="Abrir mapa del museo" title="Mapa del museo">⌘</button>
+      <button class="icon-button" id="journalButton" aria-label="Abrir cuaderno de recuerdos" title="Cuaderno">▤</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="scene scene-entry active" data-scene="entry" aria-label="Entrada al museo">
+      <div class="entry-architecture parallax" data-depth="0.12">
+        <div class="entry-ceiling"></div><div class="entry-wall left-wall"></div><div class="entry-wall right-wall"></div>
+        <div class="entry-hall">
+          <div class="far-door"><span>014</span></div>
+          <div class="floor-grid"></div>
+          <div class="reception">
+            <div class="desk-top"></div><div class="desk-front"></div>
+            <div class="guestbook" id="guestbook" role="button" tabindex="0" aria-label="Abrir el libro de visitantes">
+              <span class="book-label">LIBRO DE VISITANTES</span><span class="book-line"></span><span class="book-line short"></span>
+            </div>
+          </div>
+          <div class="entry-frame"><div class="frame-photo blurred-photo"></div><small>Una fecha sin nombre</small></div>
+          <div class="museum-plaque">MUSEO<br><b>DE LO QUE QUEDA</b><small>ARCHIVO 014 · COLECCIÓN PRIVADA</small></div>
+          <div class="dust"></div>
+        </div>
+      </div>
+      <div class="entry-copy">
+        <p class="eyebrow">COLECCIÓN TEMPORAL · SALA 01</p>
+        <h1>Hay días que<br><em>no terminan.</em></h1>
+        <p class="intro">Un museo de un día que ya terminó,<br>pero que alguien todavía intenta recordar.</p>
+        <button class="text-button" id="beginButton">Abrir el libro de visitantes <span>↗</span></button>
+      </div>
+      <div class="entry-caption">NO SE PERMITE TOCAR EL PASADO. <span>— AUNQUE NADIE VIGILA.</span></div>
+    </section>
+
+    <section class="scene room-scene" data-scene="gallery" aria-label="Sala de primeros recuerdos">
+      <div class="scene-heading"><p class="eyebrow">SALA 01 / OBJETOS DE UN DÍA</p><h2>El principio<br><em>de algo.</em></h2><p class="scene-note">No recuerdas el orden. Recuerdas la luz.</p></div>
+      <div class="gallery-room parallax" data-depth="0.08">
+        <div class="gallery-wall"></div><div class="gallery-floor"></div>
+        <div class="gallery-window"><span></span></div>
+        <button class="exhibit photo-exhibit" data-object="photo" aria-label="Examinar fotografía">
+          <span class="pin"></span><span class="polaroid"><span class="photo-art photo-two"></span><small>16:42 — quizá</small></span><span class="exhibit-label">01 / LA FOTOGRAFÍA</span>
+        </button>
+        <button class="exhibit ticket-exhibit" data-object="ticket" aria-label="Examinar entrada">
+          <span class="ticket">CINE<br><b>2 ENTRADAS</b><small>FILA G · ASIENTOS 08—09</small></span><span class="exhibit-label">02 / ALGO QUE GUARDaste</span>
+        </button>
+        <button class="exhibit key-exhibit" data-object="receipt" aria-label="Examinar recibo">
+          <span class="receipt">CAFÉ DE LA ESQUINA<br><hr>2 cafés ........ 12.000<br>1 agua .......... 3.000<br><small>VUELVA PRONTO</small></span><span class="exhibit-label">03 / UN RECIBO</span>
+        </button>
+        <div class="gallery-bench"></div>
+        <div class="doorway"><span>HELADERÍA</span><button id="doorIcecream" aria-label="Entrar en la heladería">ENTRAR →</button></div>
+      </div>
+      <div class="bottom-hint">SELECCIONA LAS PIEZAS PARA DESPERTAR EL RECUERDO</div>
+    </section>
+
+    <section class="scene icecream-scene" data-scene="icecream" aria-label="Recuerdo de la heladería">
+      <div class="memory-stamp">RECUERDO RECONSTRUIDO<br><b>17:18 — TARDE</b></div>
+      <div class="icecream-room parallax" data-depth="0.1">
+        <div class="shop-window"><div class="window-glow"></div><div class="window-rain"></div></div>
+        <div class="shop-sign">LA PAUSA <small>HELADOS · DESDE 1987</small></div>
+        <div class="menu-board"><span>HOY TENEMOS</span><b>Vainilla</b><b>Chocolate</b><b>Fresa</b><b>Pistacho</b><small>Todo sabe un poco distinto aquí.</small></div>
+        <div class="counter"><div class="counter-top"></div><div class="tub tub-vanilla"><i></i><span>VAINILLA</span></div><div class="tub tub-choco"><i></i><span>CHOCOLATE</span></div><div class="tub tub-straw"><i></i><span>FRESA</span></div><div class="tub tub-pista"><i></i><span>PISTACHO</span></div><div class="counter-front"></div></div>
+        <div class="stool stool-one"></div><div class="stool stool-two"></div>
+        <div class="small-table"><div class="table-top"></div><div class="napkin"></div><div class="spoon"></div></div>
+        <div class="companion-silhouette"><div class="companion-head"></div><div class="companion-body"></div></div>
+      </div>
+      <div class="icecream-copy">
+        <p class="eyebrow">FRAGMENTO 02 · LA PAUSA</p>
+        <h2>“¿Pedimos<br>lo de siempre?”</h2>
+        <p>La campanilla de la puerta todavía suena cuando cierras los ojos.</p>
+        <div class="flavor-picker" id="flavorPicker">
+          <button class="flavor" data-flavor="Vainilla"><i class="scoop vanilla"></i><span>Vainilla</span><small>Suave, casi familiar.</small></button>
+          <button class="flavor" data-flavor="Chocolate"><i class="scoop chocolate"></i><span>Chocolate</span><small>Un poco más intenso.</small></button>
+          <button class="flavor" data-flavor="Fresa"><i class="scoop strawberry"></i><span>Fresa</span><small>El color de una tarde larga.</small></button>
+          <button class="flavor" data-flavor="Pistacho"><i class="scoop pistachio"></i><span>Pistacho</span><small>Una elección inesperada.</small></button>
+        </div>
+      </div>
+      <div class="memory-dialog" id="iceDialog" hidden>
+        <p class="eyebrow">LA PAUSA · 17:18</p><h3 id="dialogTitle">Una elección</h3><p id="dialogText"></p>
+        <div id="dialogChoices" class="dialog-choices"></div>
+      </div>
+    </section>
+
+    <section class="scene street-scene" data-scene="walk" aria-label="Recorrido por la ciudad">
+      <div class="street-sky"></div><div class="street-buildings"><i></i><i></i><i></i><i></i></div>
+      <div class="street-lamp lamp-a"></div><div class="street-lamp lamp-b"></div>
+      <div class="street-ground"></div><div class="street-path"></div>
+      <div class="street-tree"><i></i><b></b></div>
+      <div class="street-copy"><p class="eyebrow">FRAGMENTO 03 · EL CAMINO</p><h2>La ciudad<br>seguía ahí.</h2><p>Caminaron sin decidir a dónde ir. La tarde fue perdiendo color en las ventanas.</p></div>
+      <div class="street-discoveries">
+        <button class="street-object" data-object="leaf"><span>✳</span><b>Una hoja prensada</b><small>Junto al bordillo</small></button>
+        <button class="street-object" data-object="voice"><span>◌</span><b>Una frase a medias</b><small>En mitad de la calle</small></button>
+        <button class="street-object" data-object="photoWalk"><span>▧</span><b>Una foto movida</b><small>En el bolsillo del abrigo</small></button>
+      </div>
+      <div class="walk-choice" id="walkChoice"><p class="eyebrow">¿QUÉ HICISTE CON AQUEL SILENCIO?</p><button data-choice="silence">Lo dejé estar.</button><button data-choice="question">Pregunté qué pasaba.</button></div>
+    </section>
+
+    <section class="scene last-scene" data-scene="last" aria-label="Último recuerdo">
+      <div class="last-window"><div class="last-moon"></div><div class="last-curtain"></div></div>
+      <div class="last-room">
+        <div class="last-frame"><span>UNA IMAGEN QUE NO ENFOCA</span></div><div class="last-chair"></div><div class="last-table"><i></i></div>
+      </div>
+      <div class="last-copy"><p class="eyebrow">FRAGMENTO 04 · 20:06</p><h2>Al final del día,<br><em>quedó una pregunta.</em></h2><p>En el último tramo, ninguno quiso mirar la hora. Hay despedidas que empiezan mucho antes de decir adiós.</p>
+        <p class="last-question">Si pudieras conservar una sola cosa de ese día, ¿qué harías?</p>
+        <div class="ending-choices">
+          <button data-ending="keep">Guardarla tal como fue.</button>
+          <button data-ending="rewrite">Cambiar el último momento.</button>
+          <button data-ending="release">Dejar que el recuerdo cambie.</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene final-scene" data-scene="final" aria-label="Galería final de recuerdos">
+      <div class="final-copy"><p class="eyebrow">ARCHIVO 014 · INVENTARIO FINAL</p><h2>Lo que queda<br><em>no es el día.</em></h2><p id="finalReflection">Es la forma en que lo recuerdas ahora.</p></div>
+      <div class="memory-wall" id="memoryWall"></div>
+      <div class="final-actions"><button class="primary-button" id="restartButton">Volver a recorrer el museo ↗</button><button class="text-button" id="exportButton">Guardar mi inventario ↓</button></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>ARCHIVO 014</span><span>UN DÍA · MUCHAS FORMAS DE RECORDAR</span><span id="progressText">0 / 8 PIEZAS</span></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
+      <p class="eyebrow" id="modalEyebrow">ARCHIVO 014</p><h2 id="modalTitle"></h2><div id="modalBody"></div><div id="modalActions" class="modal-actions"></div>
+    </section>
+  </div>
+  <aside class="side-panel" id="mapPanel" aria-label="Mapa del museo" hidden>
+    <button class="panel-close" data-close="mapPanel">×</button><p class="eyebrow">PLANO DE SALAS</p><h3>El recorrido</h3>
+    <ol class="map-list"><li data-go="entry">00 · Entrada</li><li data-go="gallery">01 · Primeros recuerdos</li><li data-go="icecream">02 · La pausa</li><li data-go="walk">03 · El camino</li><li data-go="last">04 · El último recuerdo</li><li data-go="final">05 · Lo que queda</li></ol>
+    <p class="panel-note">Puedes volver a las salas ya visitadas. Algunas piezas solo aparecen cuando has estado allí.</p>
+  </aside>
+  <aside class="side-panel journal-panel" id="journalPanel" aria-label="Cuaderno de recuerdos" hidden>
+    <button class="panel-close" data-close="journalPanel">×</button><p class="eyebrow">NOTAS DEL VISITANTE</p><h3>Lo que has reunido</h3><div id="journalItems" class="journal-items"><p class="empty-note">Todavía no has recogido ningún recuerdo.</p></div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
